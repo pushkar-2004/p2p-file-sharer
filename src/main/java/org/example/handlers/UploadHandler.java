@@ -1,0 +1,30 @@
+package org.example.handlers;
+
+
+
+public class UploadHandler {
+
+    public static String handle() {
+
+        return """
+                <html>
+                <body>
+
+                    <h1>Upload File</h1>
+
+                    <form action="/upload" method="POST"
+                          enctype="multipart/form-data">
+
+                        <input type="file" name="file"/>
+
+                        <button type="submit">
+                            Upload
+                        </button>
+
+                    </form>
+
+                </body>
+                </html>
+                """;
+    }
+}
